@@ -100,7 +100,7 @@ const getCondition = (w) => {
 
 function App() {
   // react states
-  const [city, setCity] = useState("karkala");
+ 
   const [search, setSearch] = useState("");
   const [weather, setWeather] = useState(null);
   const [loading, setLoading] = useState(false);
@@ -130,7 +130,7 @@ function App() {
       }
 
       setWeather(data);
-      setCity(data.name);
+      
     } catch (err) {
       console.log("Weather error:", err.message);
       if (err.message === "Failed to fetch") {
